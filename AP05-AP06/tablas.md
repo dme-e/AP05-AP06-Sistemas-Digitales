@@ -15,4 +15,4 @@
 ## Tabla C. Prueba de la alarma
 | Umbrales (T_ON / T_OFF) | T al encenderse (°C) | T al apagarse (°C) | ¿Parpadeó el LED? |
 |---|---|---|---|
-| 28 / 26 | Pendiente | Pendiente | Pendiente |
+| 14 / 15 | 14.05 | 13.8 | S |
