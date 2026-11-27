@@ -55,7 +55,7 @@ AP05-AP06/
 | LCD I2C SDA / SCL | **GPIO21 / GPIO22** |
 | LED + resistencia 330 Ω | **GPIO19** (ánodo) · GND (cátodo) |
 
-> ⚠️ Armar siempre con el USB desconectado. El LM35 va a **VIN (5 V)**, nunca a 3V3. Si el LM35 se calienta, está al revés: desconectar ya. Si la LCD prende pero no muestra texto, girar el potenciómetro azul (contraste).
+> **Atención:** armar siempre con el USB desconectado. El LM35 va a **VIN (5 V)**, nunca a 3V3. Si el LM35 se calienta, está al revés: desconectar ya. Si la LCD prende pero no muestra texto, girar el potenciómetro azul (contraste).
 
 ## Evidencias
 
