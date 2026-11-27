@@ -1,0 +1,9 @@
+# Material interno del grupo (no forma parte de la entrega)
+AP05-AP06-roles/
+
+# Capturas de referencia (las evidencias reales van en AP05-AP06/evidencias/)
+Screenshot_*.png
+
+# Basura de sistemas operativos
+.DS_Store
+Thumbs.db
